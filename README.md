@@ -1,6 +1,11 @@
 # Enterprise Sales & Financial Analytics (AtliQ Hardware)
 End-to-end enterprise data analytics project analyzing 1.4M+ rows of sales data using Advanced SQL (CTEs, Stored Procedures, Window Functions) and Python to drive business and channel strategy.
 
+**The SQL script for enterprise views and stored procedures is available here:**  [Enterprise_Views_and_Procedures.sql](Enterprise_Views_and_Procedures.sql)
+
+**You can view the notebook here** : [eda-sql.ipynb](eda-sql.ipynb)
+
+
 ---
 
 ## 📌 Project Overview
@@ -20,7 +25,7 @@ By structuring the backend database and querying over **1.4 million rows** of tr
 
 ## 📂 Repository Contents
 * **`Enterprise_Views_and_Procedures.sql`**: The backend SQL architecture containing automated Views for Net Sales calculations, Stored Procedures for dynamic reporting, and advanced Window Functions for product ranking.
-* **`8.15_eda-sql-atliq.ipynb`**: The frontend Python notebook that connects to the MySQL database, extracts the data, and visualizes the findings.
+* **`eda-sql.ipynb`**: The frontend Python notebook that connects to the MySQL database, extracts the data, and visualizes the findings.
 * **`images/`**: Directory containing visualizations generated from the analysis.
 
 ---
